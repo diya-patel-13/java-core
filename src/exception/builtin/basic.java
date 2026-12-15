@@ -1,4 +1,4 @@
-package exception;
+package exception.builtin;
 
 public class basic {
     public static void main(String[] args) {

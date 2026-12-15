@@ -1,4 +1,4 @@
-package exception.customcheckedexception;
+package exception.custom.checkedexception;
 
 public class Students{
     private String name;

@@ -1,4 +1,4 @@
-package exception.customcheckedexception;
+package exception.custom.checkedexception;
 
 public class InvalidAgeException extends Exception{
     public InvalidAgeException(String message)

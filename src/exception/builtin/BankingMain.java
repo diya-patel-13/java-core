@@ -1,4 +1,4 @@
-package exception;
+package exception.builtin;
 
 import java.util.Scanner;
 

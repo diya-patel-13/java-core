@@ -1,4 +1,4 @@
-package exception.customuncheckedexception;
+package exception.custom.uncheckedexception;
 
 public class InsufficientStockException extends RuntimeException {
 
